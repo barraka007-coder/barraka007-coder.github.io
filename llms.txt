@@ -1,0 +1,19 @@
+# Jiří Pilař — personal journal
+
+> Personal magazine and professional profile about print technology, independent software projects, AI-assisted development, testing and historical handwriting recognition.
+
+## Czech
+- [Titulní strana](https://barraka007-coder.github.io/)
+- [Rozhovor 001](https://barraka007-coder.github.io/rozhovor-001.html)
+- [Humorná příloha](https://barraka007-coder.github.io/priloha.html)
+- [Profesní profil](https://barraka007-coder.github.io/profil.html)
+
+## English
+- [Cover](https://barraka007-coder.github.io/en/)
+- [Interview 001](https://barraka007-coder.github.io/en/rozhovor-001.html)
+- [Humour supplement](https://barraka007-coder.github.io/en/priloha.html)
+- [Professional profile](https://barraka007-coder.github.io/en/profil.html)
+
+## Public projects
+- [CzechMyNet](https://github.com/barraka007-coder/CzechMyNet-public) — Windows network monitoring.
+- [Scribamentis](https://github.com/barraka007-coder/scribamentis) — historical handwriting recognition.
