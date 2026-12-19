@@ -14,6 +14,10 @@
 - [Humour supplement](https://barraka007-coder.github.io/en/priloha.html)
 - [Professional profile](https://barraka007-coder.github.io/en/profil.html)
 
+## Articles
+- [Články](https://barraka007-coder.github.io/clanky/) · [Kdo hodnotí hodnotitele?](https://barraka007-coder.github.io/clanky/who-evaluates-the-evaluators.html)
+- [Articles](https://barraka007-coder.github.io/en/articles/) · [Who Evaluates the Evaluators?](https://barraka007-coder.github.io/en/articles/who-evaluates-the-evaluators.html)
+
 ## Public projects
 - [CzechMyNet](https://github.com/barraka007-coder/CzechMyNet-public) — Windows network monitoring.
 - [Scribamentis](https://github.com/barraka007-coder/scribamentis) — historical handwriting recognition.

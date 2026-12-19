@@ -1,0 +1,65 @@
+[
+  {
+    "slug": "who-evaluates-the-evaluators",
+    "author": "Jiří Pilař",
+    "datePublished": "2026-12-19",
+    "cs": {
+      "title": "Kdo hodnotí hodnotitele?",
+      "subtitle": "Odvětví kontroly kvality AI, které má samo problém s kvalitou.",
+      "description": "Zamyšlení nad kvalitou kvalifikačních testů, komunikací platforem a zpětnou vazbou v odvětví hodnocení AI.",
+      "file": "content/articles/who-evaluates-the-evaluators.cs.md",
+      "sources": [
+        {"group": "Kvalita kvalifikačních testů", "title": "Oneforma's Certification Tests Suck", "url": "https://www.reddit.com/r/beermoney/comments/1coo1bq/", "description": "Učitel angličtiny popisuje výhrady k jazykové certifikaci."},
+        {"group": "Kvalita kvalifikačních testů", "title": "OneForma is a complete waste of time IMO", "url": "https://www.reddit.com/r/WorkOnline/comments/x4yg7j/", "description": "Diskuse o odpovědích, otázkách a studijních materiálech."},
+        {"group": "Kvalita kvalifikačních testů", "title": "A question on the language certifications", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1x760z5/", "description": "Diskuse o jazykových otázkách a formátování zadání."},
+        {"group": "Kvalita kvalifikačních testů", "title": "STX Evaluation – Tiering Grading Certification", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1srhn6h/", "description": "Příspěvek o údajném rozdílném hodnocení stejných odpovědí."},
+        {"group": "Kvalita kvalifikačních testů", "title": "Posted a question in the community, got booted from project", "url": "https://www.reddit.com/r/outlier_ai/comments/1j0fidu/", "description": "Příspěvek o automatickém hodnocení a instrukcích."},
+        {"group": "Kvalita kvalifikačních testů", "title": "Oneforma Avalon Music Project Certification", "url": "https://www.reddit.com/r/WorkOnline/comments/17u4w7m/", "description": "Diskuse o nejasných otázkách a dostupnosti studijních materiálů."},
+        {"group": "Technické závady", "title": "Oneforma Certifications/Lucky if you don't lose all attempts to bug!", "url": "https://www.reddit.com/r/WorkOnline/comments/xrxn57/", "description": "Uživatelé popisují ztracené pokusy a zamrzání testů."},
+        {"group": "Technické závady", "title": "Suddenly got kicked out in the middle of certification and lost attempt", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1w32jo0/", "description": "Uživatel popisuje přerušenou certifikaci a vyčerpaný pokus."},
+        {"group": "Technické závady", "title": "Failed exam", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1vognfn/", "description": "Příspěvek o samovolném ukončení testu."},
+        {"group": "Technické závady", "title": "Project Removal due to unskippable tasks", "url": "https://www.reddit.com/r/outlier_ai/comments/1h7ikdo/", "description": "Diskuse o neřešitelných úlohách a vyřazení z projektu."},
+        {"group": "Technické závady", "title": "What does this mean? Can't move ahead at all", "url": "https://www.reddit.com/r/outlier_ai/comments/1i0wqw5/", "description": "Příspěvek o opakovaném přidělování vadných úloh."},
+        {"group": "Technické závady", "title": "Lost an hour of work due to platform errors", "url": "https://www.reddit.com/r/outlier_ai/comments/1h7bxbs/", "description": "Příspěvek o chybách při předávání práce mezi pracovníky a hodnotiteli."},
+        {"group": "Deaktivace účtů a přezkoumávání rozhodnutí", "title": "Another Permanent Deactivation with No Real Explanation", "url": "https://www.reddit.com/r/outlier_ai/comments/1k7s30q/", "description": "Příspěvek o deaktivaci účtu bez konkrétního vysvětlení."},
+        {"group": "Deaktivace účtů a přezkoumávání rozhodnutí", "title": "Account deactivated for following Course instructions", "url": "https://www.reddit.com/r/outlier_ai/comments/1tk2akg/", "description": "Příspěvek o podezření na rozpor mezi instrukcemi a detekcí porušení pravidel."},
+        {"group": "Deaktivace účtů a přezkoumávání rozhodnutí", "title": "Flagged for task skipping", "url": "https://www.reddit.com/r/outlier_ai/comments/1y80bcg/", "description": "Diskuse o upozorněních na údajné přeskakování úloh."},
+        {"group": "Deaktivace účtů a přezkoumávání rozhodnutí", "title": "Account deactivated – requesting a manual review", "url": "https://www.reddit.com/r/outlier_ai/comments/1xb21vz/", "description": "Žádost o ruční přezkoumání a následná reakce účtu OutlierDotAI o nápravě a omluvě."},
+        {"group": "Deaktivace účtů a přezkoumávání rozhodnutí", "title": "Account deactivation", "url": "https://www.reddit.com/r/outlier_ai/comments/1xhcqc1/", "description": "Příspěvek o deaktivaci účtu a porušení pravidel."},
+        {"group": "Deaktivace účtů a přezkoumávání rozhodnutí", "title": "Account Deactivated because of Project Tool", "url": "https://www.reddit.com/r/outlier_ai/comments/1ksc3by/", "description": "Diskuse o podezření na nesprávnou detekci a obnovení účtu."},
+        {"group": "Komunikace a zpětná vazba", "title": "My personal experience with OneForma: unclear assessments and poor support", "url": "https://www.reddit.com/r/remotework/comments/1t9b34f/", "description": "Osobní zkušenost s nejasným hodnocením a komunikací podpory."},
+        {"group": "Komunikace a zpětná vazba", "title": "Got 0% on OneForma Translation test", "url": "https://www.reddit.com/r/UHRSwork/comments/1ofvgm7/", "description": "Dotaz uživatele na nejasné zadání překladatelské certifikace."},
+        {"group": "Komunikace a zpětná vazba", "title": "Quality is King", "url": "https://www.reddit.com/r/outlier_ai/comments/1didvnj/", "description": "Diskuse o kvalitě práce, zpětné vazbě a nahraditelnosti pracovníků."}
+      ]
+    },
+    "en": {
+      "title": "Who Evaluates the Evaluators?",
+      "subtitle": "An AI quality industry with a quality problem.",
+      "description": "A reflection on qualification tests, platform communication and feedback in the AI evaluation industry.",
+      "file": "content/articles/who-evaluates-the-evaluators.en.md",
+      "sources": [
+        {"group": "Qualification test quality", "title": "Oneforma's Certification Tests Suck", "url": "https://www.reddit.com/r/beermoney/comments/1coo1bq/", "description": "An English teacher describes concerns about a language certification."},
+        {"group": "Qualification test quality", "title": "OneForma is a complete waste of time IMO", "url": "https://www.reddit.com/r/WorkOnline/comments/x4yg7j/", "description": "Discussion of answers, questions and study material."},
+        {"group": "Qualification test quality", "title": "A question on the language certifications", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1x760z5/", "description": "Discussion of language questions and formatting."},
+        {"group": "Qualification test quality", "title": "STX Evaluation – Tiering Grading Certification", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1srhn6h/", "description": "A post about allegedly inconsistent grading of identical answers."},
+        {"group": "Qualification test quality", "title": "Posted a question in the community, got booted from project", "url": "https://www.reddit.com/r/outlier_ai/comments/1j0fidu/", "description": "A post about automated grading and instructions."},
+        {"group": "Qualification test quality", "title": "Oneforma Avalon Music Project Certification", "url": "https://www.reddit.com/r/WorkOnline/comments/17u4w7m/", "description": "Discussion of ambiguous questions and the availability of study material."},
+        {"group": "Technical problems", "title": "Oneforma Certifications/Lucky if you don't lose all attempts to bug!", "url": "https://www.reddit.com/r/WorkOnline/comments/xrxn57/", "description": "Users describe lost attempts and tests freezing."},
+        {"group": "Technical problems", "title": "Suddenly got kicked out in the middle of certification and lost attempt", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1w32jo0/", "description": "A user describes an interrupted certification and an exhausted attempt."},
+        {"group": "Technical problems", "title": "Failed exam", "url": "https://www.reddit.com/r/OneFormaOfficial/comments/1vognfn/", "description": "A post about a test ending unexpectedly."},
+        {"group": "Technical problems", "title": "Project Removal due to unskippable tasks", "url": "https://www.reddit.com/r/outlier_ai/comments/1h7ikdo/", "description": "Discussion of unworkable tasks and removal from a project."},
+        {"group": "Technical problems", "title": "What does this mean? Can't move ahead at all", "url": "https://www.reddit.com/r/outlier_ai/comments/1i0wqw5/", "description": "A post about faulty tasks being repeatedly assigned."},
+        {"group": "Technical problems", "title": "Lost an hour of work due to platform errors", "url": "https://www.reddit.com/r/outlier_ai/comments/1h7bxbs/", "description": "A post about errors when passing work between contributors and reviewers."},
+        {"group": "Account deactivation and review", "title": "Another Permanent Deactivation with No Real Explanation", "url": "https://www.reddit.com/r/outlier_ai/comments/1k7s30q/", "description": "A post about account deactivation without a specific explanation."},
+        {"group": "Account deactivation and review", "title": "Account deactivated for following Course instructions", "url": "https://www.reddit.com/r/outlier_ai/comments/1tk2akg/", "description": "A post about a suspected conflict between instructions and violation detection."},
+        {"group": "Account deactivation and review", "title": "Flagged for task skipping", "url": "https://www.reddit.com/r/outlier_ai/comments/1y80bcg/", "description": "Discussion of warnings about alleged task skipping."},
+        {"group": "Account deactivation and review", "title": "Account deactivated – requesting a manual review", "url": "https://www.reddit.com/r/outlier_ai/comments/1xb21vz/", "description": "A request for manual review and a subsequent response from OutlierDotAI describing remediation and apologising."},
+        {"group": "Account deactivation and review", "title": "Account deactivation", "url": "https://www.reddit.com/r/outlier_ai/comments/1xhcqc1/", "description": "A post about account deactivation and a breach of the rules."},
+        {"group": "Account deactivation and review", "title": "Account Deactivated because of Project Tool", "url": "https://www.reddit.com/r/outlier_ai/comments/1ksc3by/", "description": "Discussion of suspected incorrect detection and account restoration."},
+        {"group": "Communication and feedback", "title": "My personal experience with OneForma: unclear assessments and poor support", "url": "https://www.reddit.com/r/remotework/comments/1t9b34f/", "description": "A personal account of unclear assessments and support communication."},
+        {"group": "Communication and feedback", "title": "Got 0% on OneForma Translation test", "url": "https://www.reddit.com/r/UHRSwork/comments/1ofvgm7/", "description": "A user's question about unclear translation certification instructions."},
+        {"group": "Communication and feedback", "title": "Quality is King", "url": "https://www.reddit.com/r/outlier_ai/comments/1didvnj/", "description": "Discussion of work quality, feedback and worker replaceability."}
+      ]
+    }
+  }
+]

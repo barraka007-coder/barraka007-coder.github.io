@@ -4,3 +4,5 @@ exclude:
   - README.md
   - spustit-nahled.bat
   - assets/images/cartoons/README.md
+  - content
+  - scripts
